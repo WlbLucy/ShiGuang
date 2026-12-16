@@ -1,6 +1,6 @@
 # 拾光 · Shiguang
 
-<img src="Icon.png" width="96" alt="拾光图标">
+![拾光界面：左侧浏览写真，右侧预览朋友圈六图排版和文案](docs/preview.png)
 
 一款用 SwiftUI 和 Vision 编写的 macOS 本地选片工具。拖入文件夹，按左右键翻页，按空格收藏，按回车选入朋友圈预览。
 
